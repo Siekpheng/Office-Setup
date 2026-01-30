@@ -4,50 +4,29 @@ This is a way to bypass Microsoft Office activation.
 
 1. Install Microsoft Office
 
-    Clone or Downlaod this repository in to your C:\ drive
+   Clone or Download this repository in to your C:\ drive.
+   You can clone using the following command in Windows Powershell:
 
    ```bash
-   git clone
+   git clone https://github.com/Siekpheng/Office-Setup.git C:\Office-Setup
    ```
+
+   After that open Command Prompt as Administrator then paste and run the following command:
+
    ```bash
    cd /d C:\Office-Setup\ setup.exe /configure Configuration.xml
    ```
 
-3. Start the app
+2. Bypass Microsoft Office activation
+
+   Open Windows Powershell as Administrator then paste and run the following command:
 
    ```bash
-   npx expo start
+   irm https://get.activated.win | iex
    ```
 
-In the output, you'll find options to open the app in a
+   For Office activation press 2 and then 1 on your keyboard after that you can close the window.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Installation Complete
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+   Your Office installation is now completed and activated.
